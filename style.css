@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: linear-gradient(120deg, #4f46e5, #6366f1);
+    background-image: url("/imge/main\ over\ ph.jpeg");
+    background-repeat: no-repeat;
+    background-size:cover ;
+    
+    min-height: 100vh;
+}
+
+.topbar {
+    text-align: center;
+    padding: 30px 10px;
+    color: #fff;
+}
+
+.topbar h1 {
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 25px;
+}
+
+/* Cards */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 15px 25px rgba(0,0,0,0.1);
+    text-decoration: none;
+    color: #111;
+    transition: 0.4s;
+    transform: translateY(0);
+    animation: fadeUp 0.8s ease;
+}
+
+.card h3 {
+    margin-bottom: 6px;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 25px 40px rgba(0,0,0,0.2);
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    color: #fff;
+    padding: 15px 0 30px;
+    opacity: .9;
+}
+
+/* Animation */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media(max-width: 600px){
+    .topbar h1{
+        font-size: 24px;
+    }
+}
+
+
+
+
+
+/* header section */
+
+.topbar {
+    position: relative;
+    height: 260px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    color: #fff;
+    text-align: center;
+    background: url("https://images.unsplash.com/photo-1529101091764-c3526daf38fe")
+        center/cover no-repeat;
+}
+
+/* dark overlay */
+.topbar .overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg, #312e81dd, #4f46e5dd);
+}
+
+/* text + animation */
+.header-content {
+    position: relative;
+    z-index: 2;
+    animation: fadeUp 0.9s ease;
+}
+
+.header-content h1 {
+    font-size: 36px;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+}
+
+.header-content p {
+    opacity: .9;
+    margin-bottom: 18px;
+}
+
+/* button */
+.btn {
+    padding: 10px 20px;
+    border-radius: 30px;
+    border: none;
+    background: #ffffff;
+    color: #4f46e5;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+
+
+
+
+/* 
+#aline{
+    width: 400px;
+  background: lightblue;
+  padding: 20px;
+  margin: 0 center;   /* ডান–বাম থেকে সেন্টার */
+
+} */
